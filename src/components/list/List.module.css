@@ -1,0 +1,61 @@
+.list {
+	width: 282px;
+	background: #EBECF0;
+	color: #000000;
+	padding: 20px;
+	border-radius: 0;
+	box-sizing: border-box;
+	border-radius: 10px;
+	margin: 15px;
+	box-shadow: 2px 2px 8px rgb(0 0 0 / 20%);
+}
+
+.listTitle {
+	margin-top: 0;
+	font-family: 'roboto', sans-serif;
+	font-weight: 500;
+	font-size: 18px;
+}
+
+.task {
+	background: #FFFFFF;
+	color: #000000;
+	font-family: 'roboto', sans-serif;
+	font-size: 18px;
+	margin: 7px 0;
+	padding: 8px;
+	border-radius: 8px;
+	cursor: pointer;
+}
+
+.task:hover {
+	text-decoration: underline;
+}
+
+.taskLink {
+	text-decoration: none;
+}
+
+.addButton {
+	background: none;
+	border: none;
+	appearance: none;
+	font-family: 'roboto', sans-serif;
+	font-weight: 500;
+	font-size: 18px;
+	color: #5E6C84;
+	margin-top: 17px;
+	cursor: pointer;
+}
+
+.addButton:hover {
+	color: #000;
+}
+
+.addButton:disabled {
+	border-radius: 5px;
+	background-color: #ccc; 
+	color: #666;          
+	cursor: not-allowed;    
+	opacity: 0.7;          
+}

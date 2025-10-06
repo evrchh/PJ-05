@@ -1,0 +1,29 @@
+.form {
+	margin-top: 15px;
+	display: flex;
+	flex-direction: column;
+}
+
+.input {
+	display: block;
+	border: none;
+	border-radius: 8px;
+	margin-bottom: 12px;
+	padding: 8px;
+}
+
+.textarea {
+	resize: none;
+	font-family: 'Lato', sans-serif;
+}
+
+.submit {
+	background: #0079BF;
+	color: #ffffff;
+	border: none;
+	border-radius: 5px;
+	padding: 7px 9px;
+	width: 102px;
+	cursor: pointer;
+	align-self: flex-start;
+}

@@ -1,0 +1,18 @@
+.footer {
+	min-height: 50px;
+	background: #0067A3;
+	color: #ffffff;
+	display: flex;
+	padding: 0 20px;
+	align-items: center;
+}
+
+.counts {
+	display: flex;
+	flex-direction: row;
+	gap: 36px;
+}
+
+.copy {
+	margin-left: auto;
+}
